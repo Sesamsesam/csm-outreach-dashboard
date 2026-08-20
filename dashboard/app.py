@@ -8,9 +8,14 @@ Then open: http://localhost:5001
 import csv
 import json
 import os
+import sys
 import urllib.request
 import urllib.parse
 from flask import Flask, render_template_string, request, jsonify, abort
+
+if sys.platform == "win32":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
 
 app = Flask(__name__)
 

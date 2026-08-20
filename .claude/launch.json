@@ -3,7 +3,7 @@
   "configurations": [
     {
       "name": "csm-dashboard",
-      "runtimeExecutable": "python3",
+      "runtimeExecutable": "python",
       "runtimeArgs": ["dashboard/app.py"],
       "port": 5001,
       "autoPort": true
